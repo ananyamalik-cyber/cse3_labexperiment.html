@@ -37,3 +37,9 @@ h3 {
     }
     
 }
+/* Mobile */
+@media (max-width: 600px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
