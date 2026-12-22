@@ -1,0 +1,47 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    border: 1px solid black;
+    padding: 4px;
+    width: 700px;
+    height: 110px;
+}
+
+header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+}
+
+header span {
+    color: red;
+    display: inline;
+}
+
+nav a {
+    display: inline-block;
+    background-color: lightblue;
+    padding: 5px;
+    margin: 5px 2px;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.menu a {
+    display: inline-block;
+    background-color: lightgreen;
+    padding: 5px;
+    margin: 2px;
+    font-size: 12px;
+    text-decoration: none;
+    float: left;
+}
+
+.clear {
+    clear: both;
+}

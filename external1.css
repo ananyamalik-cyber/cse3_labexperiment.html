@@ -1,0 +1,76 @@
+
+body {
+    font-family: Arial;
+}
+
+.container {
+    width: 700px;
+    height: 230px;
+    border: 2px solid gray;
+    background-color: #f5f6f8;
+    padding: 8px;
+    margin: 20px auto;
+}
+
+h2 {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 6px;
+    font-size: 18px;
+}
+
+.product {
+    width: 200px;
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 6px;
+    margin: auto;
+}
+
+.image {
+    width: 200px;
+    height: 105px;
+    border: 1px solid #ddd;
+    overflow: hidden;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+h3 {
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+p {
+    font-size: 9px;
+    color: gray;
+    margin: 3px 0;
+}
+
+.price {
+    color: green;
+    font-size: 11px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+del {
+    color: gray;
+    font-size: 9px;
+    font-weight: normal;
+}
+
+button {
+    width: 100%;
+    background-color: #0866c5;
+    color: white;
+    border: none;
+    padding: 6px;
+    cursor: pointer;
+}
+
